@@ -85,4 +85,11 @@ public class Ilan {
 
     public Kullanici getKullanici() { return kullanici; }
     public void setKullanici(Kullanici kullanici) { this.kullanici = kullanici; }
+
+    public String getResimBase64() {
+        if (resim != null) {
+            return java.util.Base64.getEncoder().encodeToString(resim);
+        }
+        return null;
+    }
 }
